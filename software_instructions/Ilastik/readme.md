@@ -14,20 +14,19 @@ We support Ilastik on some of our [Image Analysis Workstations](https://intranet
 
 
 ## Using Ilastik on Nemo OnDemand (HPC)
-HPC Helpfully supports a pre-installed version of Ilastik on nemo, that you can use on Nemo Compute or OnDemand.
+HPC helpfully supports a pre-installed version of Ilastik on Nemo, that you can use on Nemo Compute or OnDemand.
 
 ### To use Ilastik on OnDemand:
 
-1.) Spin up a GPU version of OnDemand Desktop. Please be considerate when choosing resources, and don't choose more than you need, but do choose enough to accomplish your task in a timely manner.
+1.) Spin up a GPU version (`ga100` under the _Partition_ section) of OnDemand Desktop. Please be considerate when choosing resources, and don't choose more than you need, but do choose enough to accomplish your task in a timely manner.
 
 2.) At the OnDemand desktop, right click anywhere on the screen to bring up a menu, and then launch "xterm"
 
 3.) Type in the following commands to load VirtualGL and Ilastik
 
-      * ml VirtualGL
-      * ml ilastik/1.4.0.post1-gpu
-      * cd /camp/apps/eb/software/ilastik/1.4.0.post1-gpu/
-      * ./run_ilastik.sh
+      ml VirtualGL/3.1-GCC-12.3.0
+      ml ilastik/1.4.2-gpu
+      vglrun run_ilastik.sh
 
 
 You can also download [this file](https://raw.githubusercontent.com/FrancisCrickInstitute/Image-Analysis-Group/master/software_instructions/Ilastik/ilastik.sh), which is a short batch script that does the above commands. You can save it to your home directory and then type 
